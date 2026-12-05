@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://anvaya.example/sitemap.xml
+Sitemap: https://anvaya-jec9.netlify.app/sitemap.xml
