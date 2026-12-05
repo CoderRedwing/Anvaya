@@ -1,0 +1,47 @@
+@import '@fontsource-variable/fraunces/index.css';
+@import '@fontsource-variable/inter/index.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { --ease: cubic-bezier(0.22, 1, 0.36, 1); }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body {
+    @apply bg-paper font-body text-ink antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+  h1, h2, h3 { @apply font-display; font-weight: 500; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 2px solid #D8431F; outline-offset: 3px; }
+  .on-navy :focus-visible { outline-color: #F0694A; }
+  ::selection { background: #D8431F; color: #F4F0E6; }
+}
+
+@layer components {
+  .container-shell { @apply mx-auto w-full max-w-shell px-6 md:px-10; }
+  .label { @apply font-mono text-label; }
+  .prose-col { @apply max-w-[62ch]; }
+}
+
+@keyframes draw { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.grid-line { transform-origin: top; animation: draw 1.2s var(--ease) both; }
+.rise { animation: rise 0.8s var(--ease) both; }
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+.reveal.is-in { opacity: 1; transform: none; }
+
+/* Journey: rising stair on large screens */
+@media (min-width: 1024px) {
+  .stair { margin-top: calc((6 - var(--step)) * 2.75rem); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .grid-line, .rise { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}

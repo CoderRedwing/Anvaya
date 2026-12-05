@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0F1E33"/>
+  <g stroke="#2C3F5C" stroke-width="1"><path d="M100 0V630M300 0V630M500 0V630M700 0V630M900 0V630M1100 0V630"/></g>
+  <g transform="translate(80 70) scale(2.2)" fill="none" stroke="#F4F0E6" stroke-width="1.5"><rect x=".75" y="24.75" width="10.5" height="10.5"/><rect x="12.75" y="12.75" width="10.5" height="10.5"/><rect x="24.75" y=".75" width="10.5" height="10.5" fill="#F0694A" stroke="#F0694A"/></g>
+  <text x="180" y="130" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#F4F0E6">Anvaya</text>
+  <g font-family="Georgia, serif" font-size="64" fill="#F4F0E6">
+    <text x="80" y="330">Build for yourself.</text>
+    <text x="140" y="410">Build with others.</text>
+    <text x="200" y="490" fill="#F0694A">Build for the place you belong.</text>
+  </g>
+  <text x="80" y="580" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#B9B6AC">A technology community from India. Waitlist open.</text>
+</svg>
