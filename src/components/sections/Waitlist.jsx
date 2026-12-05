@@ -84,13 +84,13 @@ export default function Waitlist() {
                 <p className="mt-4 text-[0.9375rem] text-ink-soft">
                   No spam. One email, when there is something real to share.
                 </p>
-                <button
+                {/* <button
                   type="button"
                   onClick={() => run(countMeIn, 'counted')}
                   className="mt-5 border-b border-ink pb-0.5 text-[0.9375rem] hover:border-accent-deep hover:text-accent-deep"
                 >
                   Or just count me in, no email
-                </button>
+                </button> */}
                 <p role="alert" className="mt-4 text-accent-deep">
                   {status === 'error' ? 'Something went wrong. Please try again in a moment.' : ''}
                 </p>
